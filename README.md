@@ -32,18 +32,6 @@ I'm passionate about **building predictive models, computer vision systems, and 
 
 ---
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GOKUL05102003&show_icons=true&theme=radical&hide_border=true" alt="Gokul's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GOKUL05102003&theme=radical&hide_border=true" alt="Gokul's GitHub Streak" />
-</p>
-
----
-
 ### 📫 Let's Connect
 - **Email:** gokul05102003@gmail.com
 - **LinkedIn:** [Gokul R](https://linkedin.com/in/GOKUL05102003)
