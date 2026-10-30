@@ -1,4 +1,5 @@
 # Hi, I'm Gokul R! 👋
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-self-xi-jv1o9vro5x.vercel.app/)[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gokul05102003@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/GOKUL05102003)
 
 ### 🎓 B.E. Computer Science Graduate | AI Enthusiast
 
@@ -23,6 +24,8 @@ I'm passionate about **building predictive models, computer vision systems, and 
 ![RAG](https://img.shields.io/badge/RAG-4B32C3?style=for-the-badge&logo=databricks&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logoColor=white)
 
 **Web Technologies:**
 
