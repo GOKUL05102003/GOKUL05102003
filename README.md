@@ -66,5 +66,5 @@ An automated deep learning pipeline using PyTorch and EfficientNet-B7 to classif
 I'm always open to collaborating on AI/ML projects, full-stack web apps, or discussing new opportunities. Feel free to reach out!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/GOKUL05102003)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gokul05102003@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gokul05102003@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-self-xi-jv1o9vro5x.vercel.app/)
